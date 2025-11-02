@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercícios - IF, ELSE e Operadores Lógicos</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #d9e4f5, #f6f9fc);
+      margin: 0;
+      padding: 30px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #1db339;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+      margin-bottom: 20px;
+      padding: 20px;
+    }
+
+    h2 {
+      background: #1db339;
+      color: white;
+      padding: 10px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+
+    input {
+      padding: 6px;
+      margin: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background-color: #7fce1e;
+      color: white;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background-color: #1db339;
+
+    p {
+      margin-top: 10px;
+      font-weight: bold;
+      color: #333;
+    }
+    
+}
+  </style>
+</head>
+<body>
+
+  <h1>Exercícios com IF, ELSE e Operadores Lógicos e Parse</h1>
+
+  <div class="box">
+    <h2>11. Média e situação do aluno</h2>
+    <input type="number" id="n1" placeholder="Nota 1">
+    <input type="number" id="n2" placeholder="Nota 2">
+    <input type="number" id="n3" placeholder="Nota 3">
+    <button onclick="ex11()">Calcular</button>
+    <p id="res11"></p>
+  </div>
+
+  <div class="box">
+    <h2>12. Pode votar?</h2>
+    <input type="number" id="anoNasc" placeholder="Ano de nascimento">
+    <button onclick="ex12()">Verificar</button>
+    <p id="res12"></p>
+  </div>
+
+  <div class="box">
+    <h2>13. Número entre 10 e 50</h2>
+    <input type="number" id="num13" placeholder="Digite um número">
+    <button onclick="ex13()">Verificar</button>
+    <p id="res13"></p>
+  </div>
+
+  <div class="box">
+    <h2>14. Múltiplo de 5</h2>
+    <input type="number" id="num14" placeholder="Digite um número">
+    <button onclick="ex14()">Verificar</button>
+    <p id="res14"></p>
+  </div>
+
+  <div class="box">
+    <h2>15. Calculadora simples</h2>
+    <input type="number" id="num15a" placeholder="Número 1">
+    <input type="number" id="num15b" placeholder="Número 2">
+    <input type="text" id="op15" placeholder="Operação (+, -, *, /)">
+    <button onclick="ex15()">Calcular</button>
+    <p id="res15"></p>
+  </div>
+
+  <div class="box">
+    <h2>16. Desconto de 10%</h2>
+    <input type="number" id="preco" placeholder="Preço do produto">
+    <button onclick="ex16()">Aplicar desconto</button>
+    <p id="res16"></p>
+  </div>
+
+  <div class="box">
+    <h2>17. Divisível por 3 e 5</h2>
+    <input type="number" id="num17" placeholder="Digite um número">
+    <button onclick="ex17()">Verificar</button>
+    <p id="res17"></p>
+  </div>
+
+  <div class="box">
+    <h2>18. Faixa etária</h2>
+    <input type="number" id="idade18" placeholder="Digite a idade">
+    <button onclick="ex18()">Verificar</button>
+    <p id="res18"></p>
+  </div>
+
+  <div class="box">
+    <h2>19. Maior e menor número</h2>
+    <input type="number" id="a19" placeholder="Número 1">
+    <input type="number" id="b19" placeholder="Número 2">
+    <input type="number" id="c19" placeholder="Número 3">
+    <button onclick="ex19()">Comparar</button>
+    <p id="res19"></p>
+  </div>
+
+  <div class="box">
+    <h2>20. Positivo e menor que 100</h2>
+    <input type="number" id="num20" placeholder="Digite um número">
+    <button onclick="ex20()">Verificar</button>
+    <p id="res20"></p>
+  </div>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
